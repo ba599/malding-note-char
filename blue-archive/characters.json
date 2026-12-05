@@ -5,6 +5,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -22,6 +23,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -37,6 +39,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -53,6 +56,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -69,6 +73,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -84,6 +89,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -101,6 +107,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -118,6 +125,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -133,6 +141,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -148,6 +157,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -165,6 +175,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -182,6 +193,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -198,6 +210,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -214,6 +227,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -230,6 +244,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -246,6 +261,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -261,6 +277,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -278,6 +295,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -294,6 +312,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -311,6 +330,7 @@
     "range": 650,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -326,6 +346,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -341,6 +362,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -356,6 +378,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -371,6 +394,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -386,6 +410,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -402,6 +427,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -421,6 +447,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -438,6 +465,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -453,6 +481,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -468,6 +497,7 @@
     "range": 650,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -484,6 +514,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -499,6 +530,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -515,6 +547,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -530,6 +563,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -547,6 +581,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -564,6 +599,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -579,6 +615,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -596,6 +633,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -611,6 +649,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -629,6 +668,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -644,6 +684,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -661,6 +702,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -678,6 +720,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -694,6 +737,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -709,6 +753,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -728,6 +773,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -744,6 +790,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -760,6 +807,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -776,6 +824,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -792,6 +841,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -807,6 +857,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -824,6 +875,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -840,6 +892,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -856,6 +909,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -873,6 +927,7 @@
     "range": 550,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -889,6 +944,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -905,6 +961,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -921,6 +978,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -936,6 +994,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -951,6 +1010,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -968,6 +1028,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -983,6 +1044,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -998,6 +1060,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -1013,6 +1076,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1028,6 +1092,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1043,6 +1108,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1058,6 +1124,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1074,6 +1141,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1089,6 +1157,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1104,6 +1173,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -1119,6 +1189,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1134,6 +1205,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -1149,6 +1221,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1164,6 +1237,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1179,6 +1253,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1194,6 +1269,7 @@
     "range": 850,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -1209,6 +1285,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1224,6 +1301,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1239,6 +1317,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1255,6 +1334,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1270,6 +1350,7 @@
     "range": 850,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1285,6 +1366,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1300,6 +1382,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1315,6 +1398,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1331,6 +1415,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -1347,6 +1432,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -1363,6 +1449,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -1379,6 +1466,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1395,6 +1483,7 @@
     "range": 850,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1412,6 +1501,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1429,6 +1519,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1448,6 +1539,7 @@
     "range": 850,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -1464,6 +1556,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -1480,6 +1573,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1496,6 +1590,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -1512,6 +1607,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -1528,6 +1624,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1545,6 +1642,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1561,6 +1659,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1577,6 +1676,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1593,6 +1693,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1609,6 +1710,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1625,6 +1727,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -1641,6 +1744,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1657,6 +1761,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1673,6 +1778,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -1689,6 +1795,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1705,6 +1812,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1721,6 +1829,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1738,6 +1847,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "관통",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -1755,6 +1865,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1772,6 +1883,7 @@
     "range": 850,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "복합장갑",
     "aliases": [
@@ -1787,6 +1899,7 @@
     "range": 650,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "복합장갑",
     "aliases": [
@@ -1806,6 +1919,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1823,6 +1937,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1840,6 +1955,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -1855,6 +1971,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1870,6 +1987,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -1885,6 +2003,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1900,6 +2019,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -1916,6 +2036,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1931,6 +2052,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1946,6 +2068,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1961,6 +2084,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -1976,6 +2100,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -1991,6 +2116,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2006,6 +2132,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -2021,6 +2148,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2036,6 +2164,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -2051,6 +2180,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2066,6 +2196,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2081,6 +2212,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2096,6 +2228,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2111,6 +2244,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -2126,6 +2260,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -2141,6 +2276,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2157,6 +2293,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2173,6 +2310,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2188,6 +2326,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2203,6 +2342,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2220,6 +2360,7 @@
     "range": 850,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2237,6 +2378,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2253,6 +2395,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -2269,6 +2412,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2284,6 +2428,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -2300,6 +2445,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2316,6 +2462,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2332,6 +2479,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -2348,6 +2496,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2364,6 +2513,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2380,6 +2530,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -2395,6 +2546,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2411,6 +2563,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2427,6 +2580,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2443,6 +2597,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2459,6 +2614,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2476,6 +2632,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2495,6 +2652,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -2512,6 +2670,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2528,6 +2687,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -2545,6 +2705,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2561,6 +2722,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -2577,6 +2739,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2593,6 +2756,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2608,6 +2772,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2624,6 +2789,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2640,6 +2806,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2657,6 +2824,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2672,6 +2840,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2687,6 +2856,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -2702,6 +2872,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2717,6 +2888,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2732,6 +2904,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2747,6 +2920,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2762,6 +2936,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2777,6 +2952,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2792,6 +2968,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2807,6 +2984,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2822,6 +3000,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2837,6 +3016,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2853,6 +3033,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -2869,6 +3050,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -2885,6 +3067,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -2900,6 +3083,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2915,6 +3099,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2930,6 +3115,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2946,6 +3132,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -2962,6 +3149,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -2977,6 +3165,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -2994,6 +3183,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3010,6 +3200,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3026,6 +3217,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -3041,6 +3233,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3057,6 +3250,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3073,6 +3267,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3089,6 +3284,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -3105,6 +3301,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3122,6 +3319,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3137,6 +3335,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3152,6 +3351,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3167,6 +3367,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3182,6 +3383,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -3197,6 +3399,7 @@
     "range": 450,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3212,6 +3415,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3228,6 +3432,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3244,6 +3449,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3259,6 +3465,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3274,6 +3481,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -3289,6 +3497,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3305,6 +3514,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3321,6 +3531,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3336,6 +3547,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3351,6 +3563,7 @@
     "range": 850,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "중장갑",
     "aliases": [
@@ -3366,6 +3579,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3381,6 +3595,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3396,6 +3611,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3412,6 +3628,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -3427,6 +3644,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3442,6 +3660,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3458,6 +3677,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3474,6 +3694,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "경장갑",
     "aliases": [
@@ -3489,6 +3710,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3504,6 +3726,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3519,6 +3742,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3534,6 +3758,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3549,6 +3774,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -3565,6 +3791,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3582,6 +3809,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3598,6 +3826,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3614,6 +3843,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3629,6 +3859,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -3644,6 +3875,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3659,6 +3891,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -3674,6 +3907,7 @@
     "range": 550,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3690,6 +3924,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3706,6 +3941,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -3722,6 +3958,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3737,6 +3974,7 @@
     "range": 850,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3752,6 +3990,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3767,6 +4006,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -3782,6 +4022,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -3798,6 +4039,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -3814,6 +4056,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3829,6 +4072,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3844,6 +4088,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3859,6 +4104,7 @@
     "range": 650,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -3875,6 +4121,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3891,6 +4138,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "힐러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3907,6 +4155,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3922,6 +4171,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -3938,6 +4188,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -3953,6 +4204,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -3968,6 +4220,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -3983,6 +4236,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -3998,6 +4252,7 @@
     "range": 550,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -4013,6 +4268,7 @@
     "range": 350,
     "cover": false,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -4028,6 +4284,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4043,6 +4300,7 @@
     "range": 1500,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4058,6 +4316,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -4073,6 +4332,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -4088,6 +4348,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -4104,6 +4365,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -4120,6 +4382,7 @@
     "range": 450,
     "cover": false,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "경장갑",
     "aliases": [
@@ -4136,6 +4399,7 @@
     "range": 750,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "중장갑",
     "aliases": [
@@ -4153,6 +4417,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -4169,6 +4434,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -4185,6 +4451,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -4201,6 +4468,7 @@
     "range": 550,
     "cover": true,
     "role": "striker",
+    "tacticRole": "힐러",
     "attackType": "진동",
     "defenseType": "탄력장갑",
     "aliases": [
@@ -4217,6 +4485,7 @@
     "range": 750,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "신비",
     "defenseType": "중장갑",
     "aliases": [
@@ -4233,6 +4502,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "중장갑",
     "aliases": [
@@ -4249,6 +4519,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4265,6 +4536,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4281,6 +4553,7 @@
     "range": 650,
     "cover": false,
     "role": "striker",
+    "tacticRole": "서포터",
     "attackType": "신비",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4296,6 +4569,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4311,6 +4585,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4327,6 +4602,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "관통",
     "defenseType": "경장갑",
     "aliases": [
@@ -4342,6 +4618,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "진동",
     "defenseType": "경장갑",
     "aliases": [
@@ -4357,6 +4634,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4372,6 +4650,7 @@
     "range": 650,
     "cover": true,
     "role": "striker",
+    "tacticRole": "딜러",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4388,6 +4667,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4404,6 +4684,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "TS",
     "attackType": "폭발",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4419,6 +4700,7 @@
     "range": 350,
     "cover": true,
     "role": "striker",
+    "tacticRole": "탱커",
     "attackType": "진동",
     "defenseType": "특수장갑",
     "aliases": [
@@ -4434,6 +4716,7 @@
     "range": 1000,
     "cover": false,
     "role": "special",
+    "tacticRole": "서포터",
     "attackType": "관통",
     "defenseType": "특수장갑",
     "aliases": [

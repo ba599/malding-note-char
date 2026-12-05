@@ -72,6 +72,8 @@
     const ROLE_LABELS = { striker: '스트라이커', special: '스페셜' };
     const ATTACK_TYPES = ['폭발', '관통', '분해', '신비', '진동'];
     const DEFENSE_TYPES = ['경장갑', '중장갑', '복합장갑', '특수장갑', '탄력장갑'];
+    // 게임 공식 역할(전술 역할). TS는 소환 장비라 스페셜에만 있다.
+    const TACTIC_ROLES = ['탱커', '딜러', '서포터', '힐러', 'TS'];
 
 
     let characters = [];
@@ -91,6 +93,7 @@
         range: r === 'special' ? 1000 : 650,
         cover: false,
         role: r,
+        tacticRole: '딜러',
         attackType: '폭발',
         defenseType: '경장갑',
         aliases: [],
@@ -257,6 +260,9 @@
         const roleSelect = makeSelect('role', ROLES, char.role, r => ROLE_LABELS[r]);
         roleSelect.onchange = () => { char.role = roleSelect.value; render(); scheduleSave(); };
 
+        const tacticSelect = makeSelect('tacticRole', TACTIC_ROLES, char.tacticRole || '딜러');
+        tacticSelect.onchange = () => { char.tacticRole = tacticSelect.value; scheduleSave(); };
+
         const atkSelect = makeSelect('attackType', ATTACK_TYPES, char.attackType);
         atkSelect.onchange = () => { char.attackType = atkSelect.value; scheduleSave(); };
 
@@ -299,7 +305,7 @@
         }
         row.addEventListener('focusin', activateRow);
         row.addEventListener('click', activateRow);
-        row.append(nameInput, nameJpInput, roleSelect, atkSelect, defSelect, rangeSelect, coverLabel, alias.field, aliasJp.field, delBtn);
+        row.append(nameInput, nameJpInput, roleSelect, tacticSelect, atkSelect, defSelect, rangeSelect, coverLabel, alias.field, aliasJp.field, delBtn);
         listEl.appendChild(row);
       });
 
