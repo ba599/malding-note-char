@@ -4725,5 +4725,22 @@
     "aliasesJp": [
       "ウララ"
     ]
+  },
+  {
+    "name": "시미코(매지컬)",
+    "nameJp": "シミコ（マジカル）",
+    "range": 650,
+    "cover": false,
+    "role": "striker",
+    "tacticRole": "딜러",
+    "attackType": "폭발",
+    "defenseType": "경장갑",
+    "aliases": [
+      "시미코(매지컬)",
+      "매미코"
+    ],
+    "aliasesJp": [
+      "シミコ（マジカル）"
+    ]
   }
 ]
