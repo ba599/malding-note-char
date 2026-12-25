@@ -4742,5 +4742,37 @@
     "aliasesJp": [
       "シミコ（マジカル）"
     ]
+  },
+  {
+    "name": "이쿠미",
+    "nameJp": "イクミ",
+    "range": 350,
+    "cover": false,
+    "role": "striker",
+    "tacticRole": "탱커",
+    "attackType": "진동",
+    "defenseType": "특수장갑",
+    "aliases": [
+      "이쿠미"
+    ],
+    "aliasesJp": [
+      "イクミ"
+    ]
+  },
+  {
+    "name": "마미",
+    "nameJp": "マミ",
+    "range": 1000,
+    "cover": false,
+    "role": "special",
+    "tacticRole": "딜러",
+    "attackType": "진동",
+    "defenseType": "중장갑",
+    "aliases": [
+      "마미"
+    ],
+    "aliasesJp": [
+      "マミ"
+    ]
   }
 ]
